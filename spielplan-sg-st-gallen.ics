@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-////Matchcenter//DE
+TIMEZONE:(UTC+01:00) Amsterdam, Berlin, Bern, Rome, Stockholm, Vienna
+X-WR-TIMEZONE:(UTC+01:00) Amsterdam, Berlin, Bern, Rome, Stockholm, Vienna
+NAME:Spielplan SG St. Gallen
+X-WR-CALNAME:Spielplan SG St. Gallen
+BEGIN:VEVENT
+UID:519517@www.handball.ch
+SEQUENCE:0
+DTSTART:20270110T121500
+DTEND:20270110T134500
+DTSTAMP:20261226T142011
+SUMMARY:MU19P-01 - SG Kreuzlingen Weinfelden - SG St. Gallen
+LOCATION:Kreuzlingen Egelsee
+DESCRIPTION:519517
+END:VEVENT
+END:VCALENDAR
